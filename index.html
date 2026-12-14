@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Carla 🌙</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(
+                180deg,
+                #080b20,
+                #171638,
+                #30204b
+            );
+            color: white;
+            font-family: Georgia, serif;
+        }
+
+        /* ESTRELLAS */
+
+        .estrellas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                radial-gradient(white 1px, transparent 1px),
+                radial-gradient(#b9b8ff 1px, transparent 1px);
+            background-size: 90px 90px, 140px 140px;
+            background-position: 10px 20px, 60px 70px;
+            opacity: 0.6;
+            animation: brillar 4s infinite alternate;
+        }
+
+        @keyframes brillar {
+            from {
+                opacity: 0.3;
+            }
+
+            to {
+                opacity: 0.8;
+            }
+        }
+
+        /* PORTADA */
+
+        .portada {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        .luna {
+            font-size: 90px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 25px #fff3bd);
+        }
+
+        h1 {
+            font-size: 65px;
+            color: #f5d6ff;
+            text-shadow: 0 0 25px #c18bff;
+            margin-bottom: 20px;
+        }
+
+        .subtitulo {
+            font-size: 18px;
+            color: #d7c8f5;
+            margin-bottom: 40px;
+        }
+
+        button {
+            padding: 15px 35px;
+            border: 1px solid #d6a5ff;
+            border-radius: 30px;
+            background: #7650a5;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #a77bd5;
+            transform: scale(1.08);
+            box-shadow: 0 0 20px #c18bff;
+        }
+
+        /* CARTA */
+
+        .carta {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            position: relative;
+        }
+
+        .contenido {
+            max-width: 650px;
+            padding: 40px;
+            background: rgba(255,255,255,0.07);
+            border: 1px solid rgba(220,190,255,0.3);
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(8px);
+            line-height: 1.9;
+        }
+
+        h2 {
+            color: #edc7ff;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .contenido p {
+            color: #e0d7f0;
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+
+        /* FINAL */
+
+        .final {
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+        }
+
+        .final h2 {
+            font-size: 35px;
+        }
+
+        .corazon {
+            font-size: 45px;
+            margin-top: 20px;
+            animation: latir 1.5s infinite;
+        }
+
+        @keyframes latir {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="estrellas"></div>
+
+    <!-- PORTADA -->
+
+    <section class="portada">
+
+        <div class="luna">🌙</div>
+
+        <h1>Carla</h1>
+
+        <p class="subtitulo">
+            Hay personas que brillan más que las estrellas.
+        </p>
+
+        <button onclick="mostrarCarta()">
+            Tengo algo para ti ✨
+        </button>
+
+    </section>
+
+
+    <!-- CARTA -->
+
+    <section class="carta" id="carta">
+
+        <div class="contenido">
+
+            <h2>Un pequeño detalle para ti</h2>
+
+            <p>
+                Quería hacerte algo diferente,
+                algo que fuera solamente para ti.
+            </p>
+
+            <p>
+                Me hace mucha ilusión hablar contigo,
+                conocerte cada día un poquito más
+                y compartir momentos contigo.
+            </p>
+
+            <p>
+                A veces los pequeños detalles
+                son los que más significan.
+            </p>
+
+            <p>
+                Y tú tienes una forma especial
+                de hacer que mis días sean mejores.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+
+    <section class="final">
+
+        <h2>Me alegra haberte conocido, Carla.</h2>
+
+        <p>Con mucho cariño ❤️</p>
+
+        <div class="corazon">💜</div>
+
+    </section>
+
+
+    <script>
+
+        function mostrarCarta() {
+
+            document.getElementById("carta")
+            .scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
