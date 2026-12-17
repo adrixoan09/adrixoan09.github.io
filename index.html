@@ -24,7 +24,6 @@
             color: white;
             font-family: Georgia, serif;
         }
-
         /* ESTRELLAS */
         .estrellas {
             position: fixed;
@@ -46,7 +45,6 @@
                 opacity: 0.8;
             }
         }
-
         /* PORTADA */
         .portada {
             height: 100vh;
@@ -89,7 +87,6 @@
             transform: scale(1.08);
             box-shadow: 0 0 20px #c18bff;
         }
-
         /* CARTA */
         .carta {
             min-height: 80vh;
@@ -119,7 +116,6 @@
             margin-bottom: 20px;
             font-size: 17px;
         }
-
         /* FINAL */
         .final {
             text-align: center;
@@ -129,7 +125,6 @@
         .final h2 {
             font-size: 35px;
         }
-
         /* FOTO Y CORAZÓN */
         .final-detalles {
             display: flex;
@@ -158,7 +153,6 @@
                 transform: scale(1.2);
             }
         }
-
         /* ADAPTACIÓN A MÓVILES */
         @media (max-width: 480px) {
             h1 {
@@ -178,9 +172,7 @@
     </style>
 </head>
 <body>
-
     <div class="estrellas"></div>
-
     <!-- PORTADA -->
     <section class="portada">
         <div class="luna">🌙</div>
@@ -192,7 +184,6 @@
             Tengo algo para ti ✨
         </button>
     </section>
-
     <!-- CARTA -->
     <section class="carta" id="carta">
         <div class="contenido">
@@ -218,24 +209,20 @@
             </p>
         </div>
     </section>
-
     <!-- FINAL -->
     <section class="final">
         <h2>Me alegra haberte conocido, Carla.</h2>
         <p>Con mucho cariño ❤️</p>
-
         <!-- FOTO AL LADO DEL CORAZÓN -->
         <div class="final-detalles">
             <img
                 class="foto-carta"
-                src="imagenes/Ella.png"
+                src="Ella.png"
                 alt="Una foto especial"
             >
-
             <div class="corazon">💜</div>
         </div>
     </section>
-
     <script>
         function mostrarCarta() {
             document.getElementById("carta")
@@ -244,6 +231,5 @@
             });
         }
     </script>
-
 </body>
 </html>
