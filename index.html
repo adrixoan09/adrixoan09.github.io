@@ -1,25 +1,19 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Para Carla 🌙</title>
-
     <style>
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-
         html {
             scroll-behavior: smooth;
         }
-
         body {
             background: linear-gradient(
                 180deg,
@@ -32,7 +26,6 @@
         }
 
         /* ESTRELLAS */
-
         .estrellas {
             position: fixed;
             inset: 0;
@@ -45,19 +38,16 @@
             opacity: 0.6;
             animation: brillar 4s infinite alternate;
         }
-
         @keyframes brillar {
             from {
                 opacity: 0.3;
             }
-
             to {
                 opacity: 0.8;
             }
         }
 
         /* PORTADA */
-
         .portada {
             height: 100vh;
             display: flex;
@@ -68,26 +58,22 @@
             padding: 20px;
             position: relative;
         }
-
         .luna {
             font-size: 90px;
             margin-bottom: 20px;
             filter: drop-shadow(0 0 25px #fff3bd);
         }
-
         h1 {
             font-size: 65px;
             color: #f5d6ff;
             text-shadow: 0 0 25px #c18bff;
             margin-bottom: 20px;
         }
-
         .subtitulo {
             font-size: 18px;
             color: #d7c8f5;
             margin-bottom: 40px;
         }
-
         button {
             padding: 15px 35px;
             border: 1px solid #d6a5ff;
@@ -98,7 +84,6 @@
             cursor: pointer;
             transition: 0.3s;
         }
-
         button:hover {
             background: #a77bd5;
             transform: scale(1.08);
@@ -106,7 +91,6 @@
         }
 
         /* CARTA */
-
         .carta {
             min-height: 80vh;
             display: flex;
@@ -115,7 +99,6 @@
             padding: 50px 20px;
             position: relative;
         }
-
         .contenido {
             max-width: 650px;
             padding: 40px;
@@ -126,13 +109,11 @@
             backdrop-filter: blur(8px);
             line-height: 1.9;
         }
-
         h2 {
             color: #edc7ff;
             font-size: 30px;
             margin-bottom: 25px;
         }
-
         .contenido p {
             color: #e0d7f0;
             margin-bottom: 20px;
@@ -140,119 +121,128 @@
         }
 
         /* FINAL */
-
         .final {
             text-align: center;
             padding: 80px 20px;
             position: relative;
         }
-
         .final h2 {
             font-size: 35px;
         }
 
+        /* FOTO Y CORAZÓN */
+        .final-detalles {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .foto-carta {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 2px solid #d6a5ff;
+            box-shadow: 0 0 25px #c18bff;
+        }
         .corazon {
             font-size: 45px;
-            margin-top: 20px;
             animation: latir 1.5s infinite;
         }
-
         @keyframes latir {
             0%, 100% {
                 transform: scale(1);
             }
-
             50% {
                 transform: scale(1.2);
             }
         }
 
+        /* ADAPTACIÓN A MÓVILES */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 48px;
+            }
+            .contenido {
+                padding: 25px;
+            }
+            .final-detalles {
+                gap: 15px;
+            }
+            .foto-carta {
+                width: 100px;
+                height: 100px;
+            }
+        }
     </style>
 </head>
-
 <body>
 
     <div class="estrellas"></div>
 
     <!-- PORTADA -->
-
     <section class="portada">
-
         <div class="luna">🌙</div>
-
         <h1>Carla</h1>
-
         <p class="subtitulo">
             Si fueras una estrella sería la que mas brillaría
         </p>
-
         <button onclick="mostrarCarta()">
             Tengo algo para ti ✨
         </button>
-
     </section>
 
-
     <!-- CARTA -->
-
     <section class="carta" id="carta">
-
         <div class="contenido">
-
             <h2>Un pequeño detalle para ti</h2>
-
             <p>
                 Había pensado en hacerte esta página web Y como se que te gustan las CARTAS .Quería hacerte algo nuevo
                  y en respuesta a tu carta que hiciste en el móvil de tu madre que me hizo mucha ilusión.
             </p>
-
             <p>
                 Y se que lo que mas ilusión me hace es escucharte 😊
                  y pasar tiempo contigo aunque a veces lo parezca ,
-                 Aunque no nos hayamos visto en persona	y ojalá,
+                 Aunque no nos hayamos visto en persona y ojalá,
                   Se que te quiero 💕 y me haces muy feliz con cada detalle que tienes conmigo.
                    Quiero que sepas que cuentas conmigo para lo que quieras.
                    Ya sabes q soy timido y me cuentan decir estas cosas . 😁
             </p>
-
             <p>
                 A veces los pequeños detalles
                 son los que más significan.
             </p>
-
             <p>
                Y tu siempre me sacas de forma especial una sonrisa
             </p>
-
         </div>
-
     </section>
-
 
     <!-- FINAL -->
-
     <section class="final">
-
         <h2>Me alegra haberte conocido, Carla.</h2>
-
         <p>Con mucho cariño ❤️</p>
 
-        <div class="corazon">💜</div>
+        <!-- FOTO AL LADO DEL CORAZÓN -->
+        <div class="final-detalles">
+            <img
+                class="foto-carta"
+                src="imagenes/Ella.png"
+                alt="Una foto especial"
+            >
 
+            <div class="corazon">💜</div>
+        </div>
     </section>
 
-
     <script>
-
         function mostrarCarta() {
-
             document.getElementById("carta")
             .scrollIntoView({
                 behavior: "smooth"
             });
-
         }
-
     </script>
 
 </body>
